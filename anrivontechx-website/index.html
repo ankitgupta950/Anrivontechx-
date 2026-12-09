@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AnrivonTechX – Education &amp; Technology for Schools</title>
+<meta name="claude:search" content="Company website for AnrivonTechX, an early-stage education technology startup focused on schools. Sections cover vision, potential solutions, emerging technology areas, AI automation with an AI school agent that answers questions and prepares registrations, registration and enquiry forms, proposed team, roadmap and contact by email, phone and WhatsApp. Dark-or-light glassmorphism design with blue, purple and cyan accents and an AR monogram.">
+<style>
+:root{--bg:#f3f5ff;--tx:#0f1535;--mut:#4b5683;--glass:rgba(255,255,255,.65);--glass-b:rgba(99,102,241,.25);--c:#0891b2;--b:#4f46e5;--p:#9333ea;--grad:linear-gradient(135deg,#22d3ee,#6366f1 55%,#a855f7);--orb:.35;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070b1f;--tx:#eaf0ff;--mut:#9aa8d4;--glass:rgba(255,255,255,.07);--glass-b:rgba(255,255,255,.16);--c:#22d3ee;--orb:.45}}
+:root[data-theme="dark"]{--bg:#070b1f;--tx:#eaf0ff;--mut:#9aa8d4;--glass:rgba(255,255,255,.07);--glass-b:rgba(255,255,255,.16);--c:#22d3ee;--orb:.45}
+*{box-sizing:border-box}html{scroll-behavior:smooth;height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:var(--orb);z-index:-1;pointer-events:none}
+.o1{width:460px;height:460px;background:#6366f1;top:-120px;left:-100px}.o2{width:400px;height:400px;background:#22d3ee;bottom:-120px;right:-80px}.o3{width:340px;height:340px;background:#a855f7;top:45%;left:55%}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;align-items:center;gap:12px;padding:10px 18px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--glass-b)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--tx);text-decoration:none;white-space:nowrap}
+.mono{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;background:var(--grad);box-shadow:0 0 0 2px rgba(255,255,255,.18) inset}
+.links{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}.links::-webkit-scrollbar{display:none}
+.links a{color:var(--mut);text-decoration:none;padding:6px 10px;border-radius:10px;font-size:.9rem;white-space:nowrap}.links a:hover{color:var(--tx);background:var(--glass)}
+main{max-width:1060px;margin:0 auto;padding:0 18px}
+section{padding:54px 0 6px}h1,h2,h3{line-height:1.2;margin:0 0 .5em}h2{font-size:1.8rem}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{text-align:center;padding:76px 0 30px}.hero h1{font-size:clamp(2.1rem,6vw,3.7rem)}.hero p{color:var(--mut);max-width:660px;margin:0 auto 24px;font-size:1.08rem}
+.btn{display:inline-block;padding:11px 20px;border-radius:12px;color:#fff;background:var(--grad);font-weight:600;text-decoration:none;margin:4px}.btn.ghost{background:var(--glass);color:var(--tx);border:1px solid var(--glass-b)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--glass);border:1px solid var(--glass-b);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:18px;padding:22px}
+.card p,.card li{color:var(--mut);margin:.3em 0}.card ul{padding-left:1.1em;margin:.4em 0}
+.tag{display:inline-block;font-size:.74rem;padding:2px 10px;border-radius:99px;border:1px solid var(--glass-b);color:var(--c);margin-bottom:8px}
+.note{border-left:3px solid var(--c);padding:10px 14px;background:var(--glass);border-radius:0 12px 12px 0;color:var(--mut);margin:16px 0}
+.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--grad);margin-bottom:10px}
+.rank{font-size:.75rem;color:var(--mut)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}.flow span{padding:6px 14px;border-radius:99px;background:var(--glass);border:1px solid var(--glass-b);font-size:.9rem}
+ol.road{list-style:none;padding:0;margin:0;display:grid;gap:12px}ol.road li{display:flex;gap:14px;align-items:flex-start}
+.n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--grad)}
+footer{text-align:center;color:var(--mut);padding:50px 18px 30px;font-size:.88rem}
+textarea,input,select{width:100%;font:inherit;color:var(--tx);background:var(--glass);border:1px solid var(--glass-b);border-radius:12px;padding:10px 12px;margin:6px 0}
+label{display:block;font-size:.85rem;color:var(--mut);margin-top:8px}.fmsg{margin-top:10px;color:var(--c);min-height:1.2em}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:600}button.btn:disabled{opacity:.5}
+.founder{grid-column:1/-1;display:flex;gap:28px;align-items:center;flex-wrap:wrap;padding:28px}.founder .txt{flex:1;min-width:240px}.founder h3{font-size:1.7rem;margin:.2em 0}
+.ring{flex:none;padding:4px;border-radius:28px;background:var(--grad);box-shadow:0 0 44px rgba(99,102,241,.45)}
+.fphoto{display:block;width:230px;height:299px;border-radius:24px;object-fit:cover;object-position:center top;border:0}
+@media(max-width:640px){.founder{justify-content:center;text-align:center;padding:24px 18px}.fphoto{width:210px;height:273px}}
+.avatar.photo{display:block;width:88px;height:88px;object-fit:cover;object-position:center 25%;background:none;box-shadow:0 0 0 3px transparent,0 0 0 4px var(--glass-b),0 6px 20px rgba(99,102,241,.35)}
+.chat{max-height:340px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin:10px 0}.bub{padding:9px 13px;border-radius:14px;max-width:88%;white-space:pre-wrap;word-break:break-word;background:var(--glass);border:1px solid var(--glass-b)}.bub.me{align-self:flex-end;background:var(--grad);color:#fff;border:0}.draft{border:1px solid var(--c);border-radius:14px;padding:12px;margin:8px 0;white-space:pre-wrap}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:99px;background:#25d366;color:#06361a;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}.wa:hover{filter:brightness(1.08)}
+@media(max-width:640px){nav{flex-wrap:wrap}.links{width:100%;margin-left:0}}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<nav>
+  <a class="brand" href="#home"><span class="mono" aria-hidden="true">AR</span><span class="grad">AnrivonTechX</span></a>
+  <div class="links"><a href="#about">About</a><a href="#vision">Vision</a><a href="#education">Education</a><a href="#technology">Technology</a><a href="#services">Services</a><a href="#team">Team</a><a href="#partnerships">Schools</a><a href="#roadmap">Roadmap</a><a href="#future">Future Tech</a><a href="#ai">AI</a><a href="#register">Register</a><a href="#contact">Contact</a></div>
+</nav>
+<main>
+<section id="home" class="hero">
+  <h1>Technology that helps <span class="grad">schools</span> learn, run and grow</h1>
+  <p>AnrivonTechX is an early-stage education and technology startup. We are building practical digital solutions for schools, teachers and students, one validated problem at a time.</p>
+  <a class="btn" href="#partnerships">Partner with us</a><a class="btn ghost" href="#vision">Our vision</a>
+  <div class="flow" aria-label="Our approach"><span>Learn</span><span>Research</span><span>Build</span><span>Test</span><span>Launch</span><span>Improve</span><span>Scale</span><span>Ecosystem</span></div>
+</section>
+
+<section id="about"><h2>About <span class="grad">AnrivonTechX</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Who we are</h3><p>A school-focused education technology startup founded by <strong>Ankit Gupta</strong>. We combine education and technology to solve real, practical problems for schools.</p></div>
+    <div class="card"><h3>Where we are</h3><p>Foundation stage. We are researching the school market and validating our first product idea before launching any service.</p></div>
+    <div class="card"><h3>Our focus</h3><p>Schools first: school management, teachers, students and educational institutions.</p></div>
+  </div>
+  <p class="note">Honesty note: we do not claim any clients, partnerships, revenue or certifications yet. Anything shown as “proposed” is a plan, not a confirmed fact.</p>
+</section>
+
+<section id="vision"><h2>Our <span class="grad">Vision</span> &amp; Mission</h2>
+  <div class="grid">
+    <div class="card"><h3>Vision</h3><p>A complete education and technology ecosystem connecting schools, students, teachers and institutions with modern digital learning.</p></div>
+    <div class="card"><h3>Mission</h3><ul><li>Make schools technology-enabled</li><li>Introduce students to practical technology skills</li><li>Build digital learning solutions</li><li>Improve school administrative processes</li><li>Develop our own scalable platforms over time</li></ul></div>
+  </div>
+</section>
+
+<section id="education"><h2>Education <span class="grad">Solutions</span></h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Potential area</span><h3>Digital learning</h3><p>School-focused learning platforms and digital educational content.</p></div>
+    <div class="card"><span class="tag">Potential area</span><h3>Teacher &amp; student tools</h3><p>Teacher support tools and student learning management.</p></div>
+    <div class="card"><span class="tag">Potential area</span><h3>Practical tech education</h3><p>Hands-on introduction to coding and technology skills.</p></div>
+  </div>
+</section>
+
+<section id="technology"><h2>Technology <span class="grad">Solutions</span></h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Potential area</span><h3>Software development</h3><p>School websites, management software, student and teacher portals, attendance and communication systems.</p></div>
+    <div class="card"><span class="tag">Potential area</span><h3>Cyber security</h3><p>School website security, awareness programmes and data-protection basics. Assessments only with proper authorisation.</p></div>
+    <div class="card"><span class="tag">Potential area</span><h3>AI &amp; innovation</h3><p>AI-assisted learning support and school workflow automation.</p></div>
+  </div>
+</section>
+
+<section id="services"><h2>Products &amp; <span class="grad">Services</span></h2>
+  <div class="card"><p>We have <strong>no live products or paid services yet</strong>. The areas above become official offerings only after market demand, skills, resources and feasibility are validated with real schools. This page will be updated when that happens.</p></div>
+</section>
+
+<section id="team"><h2>Our <span class="grad">Team</span></h2>
+  <p class="note">Proposed team structure. Roles become formal appointments only when the Founder confirms them. Initials are shown instead of photos for members whose original photos have not been provided yet.</p>
+  <div class="grid">
+    <div class="card founder"><div class="ring"><img class="fphoto" src="assets/founder.jpg" alt="Ankit Gupta, Founder of AnrivonTechX" width="230" height="299"></div><div class="txt"><span class="tag">Founder</span><h3 class="grad">Ankit Gupta</h3><p>Leads the company vision, strategy, product direction and final decisions. Building AnrivonTechX step by step into a school-focused education and technology ecosystem.</p><a class="btn" href="https://wa.me/919532466506?text=Hello%20Ankit%2C%20I%20would%20like%20to%20connect%20with%20AnrivonTechX." target="_blank" rel="noopener noreferrer">Message on WhatsApp</a></div></div>
+    <div class="card"><img class="avatar photo" src="assets/purushottam.jpg" alt="Purushottam Yadav, Head of Business Development and Head of Communication" width="88" height="88"><h3>Purushottam Yadav</h3><div class="rank">Head of Business Development &amp; Head of Communication</div><p>School partnerships, client communication and relationships.</p></div>
+    <div class="card"><div class="avatar">AGo</div><h3>Akhilesh Goswami</h3><div class="rank">Software Developer</div><p>Application development and maintenance.</p></div>
+    <div class="card"><div class="avatar">RR</div><h3>Rudra Roy</h3><div class="rank">CTO &amp; Cyber Security Specialist</div><p>Technology strategy, architecture and security direction.</p></div>
+    <div class="card"><div class="avatar">RRa</div><h3>Rishav Raj</h3><div class="rank">Second Head of Business Development</div><p>School outreach, partnerships and client acquisition support.</p></div>
+    <div class="card"><div class="avatar">DY</div><h3>Durvesh Yadav</h3><div class="rank">Technical Team</div><p>Development support, testing and maintenance.</p></div>
+    <div class="card"><div class="avatar">AV</div><h3>Arvind Verma</h3><div class="rank">Frontend Developer</div><p>Responsive interfaces and user experience.</p></div>
+  </div>
+</section>
+
+<section id="partnerships"><h2>School <span class="grad">Partnerships</span></h2>
+  <div class="card"><p>We want to build with schools, not just for them. If you run or work in a school and have a real problem with administration, communication, attendance or digital learning, we would like to understand it and explore a small pilot.</p>
+  <p>Process: understand your needs → propose a solution → demonstrate → pilot → improve together.</p></div>
+</section>
+
+<section id="roadmap"><h2>Our <span class="grad">Roadmap</span></h2>
+  <p class="note">Planned phases. Timelines will be added as they are confirmed.</p>
+  <ol class="road">
+    <li><span class="n">1</span><div><strong>Foundation</strong><br><span class="rank">School market research, competitor study, business validation</span></div></li>
+    <li><span class="n">2</span><div><strong>Skill development</strong><br><span class="rank">Frontend, backend, databases, cyber security fundamentals, AI tools</span></div></li>
+    <li><span class="n">3</span><div><strong>First product</strong><br><span class="rank">Pick one real school problem, build an MVP, test and improve</span></div></li>
+    <li><span class="n">4</span><div><strong>First school partnership</strong><br><span class="rank">Proposal, demo and pilot with a school</span></div></li>
+    <li><span class="n">5</span><div><strong>Business growth</strong><br><span class="rank">Support, maintenance and sustainable revenue</span></div></li>
+    <li><span class="n">6</span><div><strong>Ecosystem</strong><br><span class="rank">Integrated platform for students, teachers and schools</span></div></li>
+  </ol>
+</section>
+
+<section id="future"><h2>Emerging <span class="grad">Technology</span></h2>
+  <p class="note">Technologies we are exploring for schools. These are research directions, not live offerings. We will add one only after it solves a real school problem and is safe, affordable and practical.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Exploring</span><h3>AI tutors &amp; personalised learning</h3><p>Adaptive practice and doubt-solving that adjusts to each student&rsquo;s level.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Learning analytics</h3><p>Simple progress dashboards that help teachers spot students who need support.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>AR / VR &amp; simulations</h3><p>Virtual science labs and 3D models for concepts that are hard to show in a classroom.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Voice &amp; multilingual AI</h3><p>Speech-to-text and support for Hindi and regional languages.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Mobile apps &amp; PWAs</h3><p>Fast, installable parent and student apps that work on low-end phones and weak networks.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>IoT &amp; smart campus</h3><p>Smart attendance, safety alerts and energy monitoring, designed with privacy first.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Cloud &amp; scalable infrastructure</h3><p>Reliable hosting, backups and low-cost scaling for school software.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Modern cyber security</h3><p>Multi-factor sign-in, least-privilege access and encryption for school and student data.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Coding, robotics &amp; STEM</h3><p>Hands-on learning with low-cost boards such as Arduino and Raspberry Pi.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Verifiable digital credentials</h3><p>Tamper-evident certificates and records that can be checked online.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Accessibility</h3><p>Screen-reader support, captions and readable design so every student can take part.</p></div>
+    <div class="card"><span class="tag">Exploring</span><h3>Responsible AI &amp; data privacy</h3><p>Child-safe AI, clear consent and alignment with India&rsquo;s data-protection law (DPDP Act, 2023).</p></div>
+  </div>
+</section>
+
+<section id="ai"><h2>AI <span class="grad">Automation</span></h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Potential area</span><h3>School workflow automation</h3><ul><li>Drafting notices and circulars</li><li>Attendance and fee-reminder messages</li><li>Report and summary generation</li></ul></div>
+    <div class="card"><span class="tag">Potential area</span><h3>AI learning assistance</h3><ul><li>Doubt-solving helpers for students</li><li>Lesson-planning support for teachers</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>AnrivonTechX School Agent</h3>
+    <p class="rank">An AI agent that answers questions about AnrivonTechX and, when you want, prepares your registration or enquiry for sending.</p>
+    <p id="ai-status">Checking whether the AI agent is available in your viewer&hellip;</p>
+    <div id="ai-box" hidden>
+      <div id="ag-log" class="chat" aria-live="polite"></div>
+      <div id="ag-draft" class="draft" hidden></div>
+      <textarea id="ai-q" rows="2" maxlength="500" placeholder="Try: I run a school in Lucknow and want a website. How can I register?" aria-label="Message to the AI agent"></textarea>
+      <div class="row"><button id="ai-go" class="btn" type="button">Send</button><button id="ag-reset" class="btn ghost" type="button">New chat</button></div>
+      <p class="rank">AI can make mistakes. Nothing is submitted until you press a send button yourself. Do not share passwords or private student data.</p>
+    </div>
+  </div>
+  </section>
+
+<section id="register"><h2>Register &amp; <span class="grad">Enquire</span></h2>
+  <p class="note">Your details are sent to AnrivonTechX through your own WhatsApp or email app when you press Send there. They are not stored on this website.</p>
+  <div class="grid">
+    <div class="card"><h3>Register your interest</h3>
+      <label for="reg-type">I am a</label><select id="reg-type"><option>School / institution</option><option>Teacher</option><option>Student</option><option>Parent</option><option>Other</option></select>
+      <label for="reg-name">Full name *</label><input id="reg-name" maxlength="80" autocomplete="name">
+      <label for="reg-org">School / organisation</label><input id="reg-org" maxlength="100" autocomplete="organization">
+      <label for="reg-city">City</label><input id="reg-city" maxlength="60">
+      <label for="reg-phone">Phone / WhatsApp number *</label><input id="reg-phone" type="tel" maxlength="18" autocomplete="tel">
+      <label for="reg-email">Email</label><input id="reg-email" type="email" maxlength="100" autocomplete="email">
+      <label for="reg-interest">Interested in</label><select id="reg-interest"><option>School website</option><option>School management software</option><option>Digital learning</option><option>Cyber security awareness</option><option>AI automation</option><option>Other</option></select>
+      <div class="row"><button class="btn" type="button" data-kind="reg" data-ch="wa">Send on WhatsApp</button><button class="btn ghost" type="button" data-kind="reg" data-ch="mail">Send by email</button></div>
+      <div class="fmsg" id="reg-msg" role="status"></div></div>
+    <div class="card"><h3>Send an enquiry</h3>
+      <label for="enq-name">Your name *</label><input id="enq-name" maxlength="80" autocomplete="name">
+      <label for="enq-phone">Phone (optional)</label><input id="enq-phone" type="tel" maxlength="18">
+      <label for="enq-msg">Your question *</label><textarea id="enq-msg" rows="4" maxlength="800"></textarea>
+      <div class="row"><button class="btn" type="button" data-kind="enq" data-ch="wa">Send on WhatsApp</button><button class="btn ghost" type="button" data-kind="enq" data-ch="mail">Send by email</button></div>
+      <div class="fmsg" id="enq-msg-out" role="status"></div></div>
+  </div>
+</section>
+
+<section id="contact"><h2><span class="grad">Contact</span> Us</h2>
+  <div class="grid"><div class="card"><h3>Email</h3><p><a href="mailto:Arivontechx@gmail.com" style="color:var(--c)">Arivontechx@gmail.com</a></p></div><div class="card"><h3>Phone</h3><p><a href="tel:+919532466506" style="color:var(--c)">+91 95324 66506</a></p></div><div class="card"><h3>WhatsApp</h3><p><a href="https://wa.me/919532466506?text=Hello%20AnrivonTechX%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener noreferrer" style="color:var(--c)">Chat on WhatsApp</a></p></div></div><p class="note">Schools and partners are welcome to write or call. A physical address will be added once the Founder confirms one.</p>
+</section>
+</main>
+<a class="wa" href="https://wa.me/919532466506?text=Hello%20AnrivonTechX%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener noreferrer" aria-label="Chat with AnrivonTechX on WhatsApp">💬 WhatsApp</a>
+<footer>© 2026 AnrivonTechX · Founded by Ankit Gupta<br>Early-stage startup. Company registration status is not claimed on this page.</footer>
+<script>
+(async function () {
+  var status = document.getElementById('ai-status'), box = document.getElementById('ai-box');
+  var sample = null;
+  try { sample = window.claude ? await window.claude.use('sample') : null; } catch (e) { sample = null; }
+  if (!sample) { status.textContent = 'The AI agent is available only when this page is opened inside Claude. It is not active in this view. You can still use the registration and enquiry forms on this page.'; return; }
+  status.hidden = true; box.hidden = false;
+  var WA = '919532466506', MAIL = 'Arivontechx@gmail.com', NL = String.fromCharCode(10);
+  var FACTS = [
+    'AnrivonTechX is an early-stage, school-focused education technology startup founded by Ankit Gupta.',
+    'It is at the foundation stage: researching the school market and validating a first product.',
+    'Potential areas (not yet live offerings): digital learning tools, school software (websites, management, portals), cyber security awareness, and AI automation for school workflows.',
+    'Emerging technologies being explored for schools: AI tutors, learning analytics, AR/VR, voice and multilingual AI, mobile apps, IoT, cloud, cyber security, STEM kits, digital credentials, accessibility, responsible AI.',
+    'The team is a proposed structure until the Founder confirms it: Ankit Gupta (Founder), Purushottam Yadav (Head of Business Development and Head of Communication), Akhilesh Goswami (Software Developer), Rudra Roy (CTO and Cyber Security Specialist), Rishav Raj (Second Head of Business Development), Durvesh Yadav (Technical Team), Arvind Verma (Frontend Developer).',
+    'There are no live products, paid services, prices, clients, partnerships, revenue or certifications yet.',
+    'Contact: Arivontechx@gmail.com, phone and WhatsApp +91 95324 66506.'
+  ].join(NL);
+  var INSTR = [
+    'You are the AnrivonTechX School Agent on the company website.',
+    'Rules: answer ONLY from the company facts (call get_company_facts if unsure). Never invent prices, timelines, clients, features or qualifications. If you do not know, say so and give the contact details.',
+    'Reply in the same language as the visitor (English, Hindi or Hinglish). Be brief and friendly.',
+    'If the visitor wants to register interest or send an enquiry, collect the needed details conversationally (name and phone are required), then call prepare_registration or prepare_enquiry. Ask for at most two missing items at a time.',
+    'After preparing a draft, tell the visitor to review it and press the WhatsApp or email button themselves. NEVER say anything was sent or submitted.',
+    'Do not collect passwords, ID numbers or private student data. Politely decline unrelated requests.'
+  ].join(NL);
+  var log = document.getElementById('ag-log'), draftBox = document.getElementById('ag-draft');
+  var q = document.getElementById('ai-q'), go = document.getElementById('ai-go'), reset = document.getElementById('ag-reset');
+  var history = [];
+
+  function bubble(role, text) { var d = document.createElement('div'); d.className = 'bub' + (role === 'user' ? ' me' : ''); d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; }
+  function openLink(url) { var a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; document.body.appendChild(a); a.click(); a.remove(); }
+  function showDraft(subject, lines) {
+    var body = lines.join(NL);
+    draftBox.replaceChildren();
+    var h = document.createElement('strong'); h.textContent = 'Draft ready - review, then send:'; draftBox.appendChild(h);
+    var pre = document.createElement('div'); pre.textContent = body; pre.style.margin = '8px 0'; draftBox.appendChild(pre);
+    var row = document.createElement('div'); row.className = 'row';
+    var b1 = document.createElement('button'); b1.type = 'button'; b1.className = 'btn'; b1.textContent = 'Send on WhatsApp';
+    b1.addEventListener('click', function () { openLink('https://wa.me/' + WA + '?text=' + encodeURIComponent(body)); });
+    var b2 = document.createElement('button'); b2.type = 'button'; b2.className = 'btn ghost'; b2.textContent = 'Send by email';
+    b2.addEventListener('click', function () { openLink('mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)); });
+    row.appendChild(b1); row.appendChild(b2); draftBox.appendChild(row); draftBox.hidden = false;
+  }
+  var phoneOk = function (p) { return /^[+0-9][0-9 -]{7,16}$/.test(String(p || '').trim()); };
+  var clean = function (v, n) { return String(v == null ? '' : v).replace(/[\r\n]+/g, ' ').trim().slice(0, n); };
+
+  var TOOLS = [
+    { name: 'get_company_facts', description: 'Returns the verified facts about AnrivonTechX. Use before answering company questions.', inputSchema: { type: 'object', properties: {} }, execute: function () { return FACTS; } },
+    { name: 'prepare_registration', description: 'Prepare a registration draft once you have at least name and phone. Does NOT submit anything.',
+      inputSchema: { type: 'object', properties: { type: { type: 'string', enum: ['School / institution', 'Teacher', 'Student', 'Parent', 'Other'] }, name: { type: 'string' }, organisation: { type: 'string' }, city: { type: 'string' }, phone: { type: 'string' }, email: { type: 'string' }, interest: { type: 'string', enum: ['School website', 'School management software', 'Digital learning', 'Cyber security awareness', 'AI automation', 'Other'] } }, required: ['name', 'phone'] },
+      execute: function (i) {
+        var name = clean(i.name, 80); if (name.length < 2) throw new Error('A valid name is required.');
+        if (!phoneOk(i.phone)) throw new Error('A valid phone number is required.');
+        showDraft('Registration - ' + name, ['Registration - AnrivonTechX (via AI agent)', 'Type: ' + (clean(i.type, 40) || 'Other'), 'Name: ' + name, 'Organisation: ' + (clean(i.organisation, 100) || '-'), 'City: ' + (clean(i.city, 60) || '-'), 'Phone: ' + clean(i.phone, 18), 'Email: ' + (clean(i.email, 100) || '-'), 'Interested in: ' + (clean(i.interest, 40) || 'Other')]);
+        return 'Draft prepared and shown to the visitor. It has NOT been sent; the visitor must press a send button.';
+      } },
+    { name: 'prepare_enquiry', description: 'Prepare an enquiry draft once you have name and message. Does NOT submit anything.',
+      inputSchema: { type: 'object', properties: { name: { type: 'string' }, phone: { type: 'string' }, message: { type: 'string' } }, required: ['name', 'message'] },
+      execute: function (i) {
+        var name = clean(i.name, 80), msg = clean(i.message, 800);
+        if (name.length < 2 || msg.length < 5) throw new Error('Name and message are required.');
+        showDraft('Enquiry - ' + name, ['Enquiry - AnrivonTechX (via AI agent)', 'Name: ' + name, 'Phone: ' + (clean(i.phone, 18) || '-'), '', 'Message: ' + msg]);
+        return 'Draft prepared and shown to the visitor. It has NOT been sent; the visitor must press a send button.';
+      } }
+  ];
+
+  async function turn() {
+    var text = q.value.trim(); if (!text) return;
+    q.value = ''; go.disabled = true; bubble('user', text); history.push({ role: 'user', content: text });
+    var wait = bubble('assistant', 'Thinking...');
+    var msgs = history.slice(-12).map(function (m) { return { role: m.role, content: m.content }; });
+    msgs[msgs.length - 1] = { role: 'user', content: INSTR + NL + NL + 'Visitor message: ' + text };
+    try {
+      var r = await sample(msgs, { cache: false, tools: TOOLS, onText: function (t) { wait.textContent = t.text; log.scrollTop = log.scrollHeight; } });
+      wait.textContent = r.text || 'Done.'; history.push({ role: 'assistant', content: r.text || 'Done.' });
+    } catch (e) {
+      history.pop(); wait.textContent = e && e.code === 'not_granted' ? 'AI access was not granted.' : e && e.code === 'rate_limited' ? 'Too many messages. Please wait a moment.' : 'The agent is unavailable right now.';
+    } finally { go.disabled = false; }
+  }
+  go.addEventListener('click', turn);
+  q.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); turn(); } });
+  reset.addEventListener('click', function () { history = []; log.replaceChildren(); draftBox.hidden = true; draftBox.replaceChildren(); bubble('assistant', 'Namaste! I am the AnrivonTechX School Agent. Ask me about the company, or tell me if you want to register or send an enquiry.'); });
+  reset.click();
+})();
+</script>
+<script>
+(function () {
+  var WA = '919532466506', MAIL = 'Arivontechx@gmail.com', NL = String.fromCharCode(10);
+  function val(id) { return document.getElementById(id).value.trim(); }
+  function open(url) { var a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; document.body.appendChild(a); a.click(); a.remove(); }
+  function send(kind, ch) {
+    var out = document.getElementById(kind === 'reg' ? 'reg-msg' : 'enq-msg-out'), lines, subject;
+    if (kind === 'reg') {
+      var n = val('reg-name'), p = val('reg-phone');
+      if (n.length < 2 || !/^[+0-9][0-9 -]{7,16}$/.test(p)) { out.textContent = 'Please enter your name and a valid phone number.'; return; }
+      lines = ['Registration - AnrivonTechX', 'Type: ' + val('reg-type'), 'Name: ' + n, 'Organisation: ' + (val('reg-org') || '-'), 'City: ' + (val('reg-city') || '-'), 'Phone: ' + p, 'Email: ' + (val('reg-email') || '-'), 'Interested in: ' + val('reg-interest')];
+      subject = 'Registration - ' + n;
+    } else {
+      var n2 = val('enq-name'), m = val('enq-msg');
+      if (n2.length < 2 || m.length < 5) { out.textContent = 'Please enter your name and your question.'; return; }
+      lines = ['Enquiry - AnrivonTechX', 'Name: ' + n2, 'Phone: ' + (val('enq-phone') || '-'), '', 'Message: ' + m];
+      subject = 'Enquiry - ' + n2;
+    }
+    var body = lines.join(NL);
+    if (ch === 'wa') { open('https://wa.me/' + WA + '?text=' + encodeURIComponent(body)); out.textContent = 'WhatsApp is opening. Press Send there to submit.'; }
+    else { open('mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)); out.textContent = 'Your email app is opening. Press Send there to submit.'; }
+  }
+  var btns = document.querySelectorAll('button[data-kind]');
+  for (var i = 0; i < btns.length; i++) btns[i].addEventListener('click', function (e) { send(e.currentTarget.dataset.kind, e.currentTarget.dataset.ch); });
+})();
+</script>
+</body>
+</html>
